@@ -150,7 +150,7 @@ psql "postgresql://rag_user:rag_password@localhost:5432/rag_db" -f sql/init.sql
 ## Python app setup
 
 ```bash
-cd /Users/rishabhchandel/Documents/my_development/Rag
+cd /pdf-rag-ollama-qwen-pgvector
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
@@ -166,7 +166,7 @@ Edit `.env` if your database URL or Ollama host differs.
 ### 1. Ingest your PDF
 
 ```bash
-cd /Users/rishabhchandel/Documents/my_development/Rag
+cd pdf-rag-ollama-qwen-pgvector
 source .venv/bin/activate
 python src/ingest.py /path/to/your/document.pdf --init-db
 ```
